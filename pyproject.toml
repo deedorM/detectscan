@@ -1,0 +1,8 @@
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+filterwarnings = ["ignore:pkg_resources is deprecated:UserWarning"]
+# Do not create the .pytest_cache folder.
+addopts = "-p no:cacheprovider"
+# Delete pytest's temporary folders (tmp_path) when the run ends.
+tmp_path_retention_policy = "none"
